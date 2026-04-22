@@ -23,7 +23,8 @@ export default defineNuxtConfig({
 		},
 	},
 	devServer: {
-		host: `0.0.0.0`,
+		host: "0.0.0.0",
+    port: 7500,
 	},
 	compatibilityDate: `2024-04-03`,
 	vite: {

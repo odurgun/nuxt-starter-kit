@@ -17,7 +17,7 @@ useSeoMeta({
 		<div class="pointer-events-none absolute -right-24 bottom-10 h-64 w-64 rounded-full bg-cyan-300/30 blur-3xl" />
 		<main class="relative mx-auto flex min-h-screen w-full max-w-3xl flex-col items-start justify-center gap-6 px-6 py-16">
 			<p class="rounded-full border border-emerald-200 bg-white/70 px-3 py-1 text-sm font-semibold text-emerald-700 shadow-sm backdrop-blur">
-				Nuxt Starter Template
+			Ozcan Durgun, Nuxt Template	
 			</p>
 			<h1 class="text-3xl font-semibold tracking-tight text-neutral-900 sm:text-4xl">
 				Clean, modular, and ready to build on.
@@ -25,6 +25,7 @@ useSeoMeta({
 			<p class="max-w-2xl text-base leading-relaxed text-neutral-700">
 				This project provides a lightweight Nuxt 4 foundation with TypeScript, TailwindCSS, and ESLint so you can ship quickly without business-specific constraints.
 			</p>
+      <p class="italic font-medium ">Last update: April 22, 2026</p>
 			<div class="flex flex-wrap gap-3">
 				<NuxtLink
 					to="https://nuxt.com/docs"
