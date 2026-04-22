@@ -24,3 +24,15 @@ logs
 !.env.example
 
 .npmrc
+
+# Lockfiles (optional - pick one to track)
+bun.lock
+package-lock.json
+yarn.lock
+
+# IDE
+.vscode/
+.idea/
+
+
+

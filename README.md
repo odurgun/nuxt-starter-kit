@@ -1,25 +1,6 @@
 # ⚡ Nuxt 4 Starter Template
 
-<p align="center">
-  <strong>Production-ready Nuxt 4 starter with TypeScript, TailwindCSS 4 & ESLint</strong>
-</p>
 
-<p align="center">
-  <a href="https://nuxt-starter-template-seven.vercel.app/">🌐 Live Demo</a> •
-  <a href="#-quick-start">Quick Start</a> •
-  <a href="#-features">Features</a> •
-  <a href="#-tech-stack">Tech Stack</a>
-</p>
-
-<p align="center">
-  <a href="https://nuxt.com"><img src="https://img.shields.io/badge/Nuxt-4-00DC82?logo=nuxt.js&logoColor=white" alt="Nuxt 4"></a>
-  <a href="https://www.typescriptlang.org"><img src="https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white" alt="TypeScript"></a>
-  <a href="https://tailwindcss.com"><img src="https://img.shields.io/badge/Tailwind-4-38B2AC?logo=tailwind-css&logoColor=white" alt="TailwindCSS"></a>
-  <a href="/LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT"></a>
-  <img src="https://img.shields.io/github/stars/MaximeBignolet/nuxt-starter-template?style=social" alt="GitHub stars">
-</p>
-
----
 
 ## 🎯 Why This Template?
 
@@ -36,72 +17,59 @@ A clean, modern, and **production-tested** Nuxt 4 starter that saves you hours o
 
 ## 🚀 Quick Start
 
-### [🎯 Use This Template](https://github.com/MaximeBignolet/nuxt-starter-template/generate)
+### Use This Template
 **Get started in 30 seconds** ← Click to create your own repository
 
 ### Or clone manually:
 
 ```bash
 # Clone the repository
-git clone https://github.com/MaximeBignolet/nuxt-starter-template.git
-cd nuxt-starter-template
+git clone https://github.com/odurgun/nuxt-starter-kit.git
+cd nuxt-starter-kit
 
 # Install dependencies
-npm install
+bun install
 
 # Start development server
-npm run dev
+bun run dev
 ```
 
-Server runs on `http://localhost:3000` 🚀
+Default Server runs on `http://localhost:7500` 🚀
+You can change the port on `nuxt.config.ts`
 
 ### Build for Production
 
 ```bash
 # Build the application
-npm run build
+bun run build
 
 # Preview production build
-npm run preview
+bun run preview
 ```
 
-> 💡 **Tip:** Use either `npm` or `yarn` consistently to avoid lockfile conflicts.
+> 💡 **Tip:** You can also use either `npm`, `yarn`, `deno` instead of `bun` but use the same package manager consistently to avoid lockfile conflicts. I am assuming you have one of the package managers is already installed. if not, check `https://bun.com` for installation (or search other package managers)
 
----
-
-## 📦 What's Included
-
-```
-nuxt-starter-template/
-├─ 🎨 TailwindCSS 4 with optimized config
-├─ 🔒 TypeScript strict mode enabled
-├─ ⚡ Vite for lightning-fast HMR
-├─ 🧹 ESLint + formatting rules configured
-├─ 📁 Clean folder structure ready to scale
-├─ 🔄 Auto-imports (composables)
-├─ 🛣️ File-based routing configured
-├─ 📝 Example app config and composables
-└─ 🚀 Vercel/Netlify deployment ready
-```
 
 ---
 
 ## 🛠️ Tech Stack
 
+The last update for the packages was April 22, 2026. You can manually update the packages in `package.json`, then run `bun install`.
+
 | Technology | Version | Purpose |
 |------------|---------|---------|
-| [Nuxt 4](https://nuxt.com) | Latest | Hybrid rendering & SSR |
-| [TypeScript](https://www.typescriptlang.org) | 5.x | Type safety |
-| [TailwindCSS](https://tailwindcss.com) | 4.x | Utility-first styling |
+| [Nuxt 4](https://nuxt.com) | 4.2.2 | Hybrid rendering & SSR |
+| [TypeScript](https://www.typescriptlang.org) | 6.0.3 | Type safety |
+| [TailwindCSS](https://tailwindcss.com) | 4.2.4 | Utility-first styling |
 | [Vite](https://vitejs.dev) | Latest | Fast bundling & HMR |
-| [ESLint](https://eslint.org) | Latest | Code quality & formatting |
+| [ESLint](https://eslint.org) | 10.2.1 | Code quality & formatting |
 
 ---
 
 ## 📁 Project Structure
 
 ```
-nuxt-starter-template/
+nuxt-starter-kit/
 ├─ app/
 │  ├─ app.vue                      # App shell
 │  ├─ app.config.ts                # App-level config (SEO/site metadata)
@@ -138,11 +106,6 @@ nuxt-starter-template/
 - 🔧 **Extensible** architecture for easy customization
 - 📦 **Production-optimized** build configuration
 
-### Deployment Ready
-- ☁️ **Vercel** deployment configured
-- 🌐 **Netlify** compatible
-- 🐳 **Docker** ready (add Dockerfile if needed)
-- 🚀 **SSR** and **SSG** modes available
 
 ---
 
@@ -150,7 +113,7 @@ nuxt-starter-template/
 
 | Feature | This Template | Official Nuxt Starter | Other Templates |
 |---------|---------------|----------------------|-----------------|
-| Nuxt 4 | ✅ | ❌ (v3) | ❌ |
+| Nuxt 4 | ✅ | ❌  | ❌ |
 | TailwindCSS 4 | ✅ | ❌ | Partial |
 | TypeScript Strict | ✅ | Partial | ❌ |
 | ESLint Configured | ✅ | ❌ | Partial |
@@ -186,46 +149,15 @@ Add your custom tokens/utilities directly in `main.css`:
 
 Adjust linting rules in `eslint.config.mjs` to match your preferences.
 
----
 
-## 🧩 Roadmap
-
-### Coming Soon
-- [ ] Authentication module (optional)
-- [ ] Dashboard layout examples
-- [ ] Dark mode toggle component
-- [ ] SEO meta module integration
-- [ ] i18n configuration example
-- [ ] Unit testing setup (Vitest)
-- [ ] E2E testing setup (Playwright)
-
-### Premium Version (Optional)
-- 🔐 Auth flow with session management
-- 📊 Dashboard with charts and analytics
-- 🎨 Extended UI components library
-- 🌙 Advanced dark mode with persistence
-- 📱 Mobile-optimized layouts
-- 🔌 CMS integration examples
-
----
-
-## 🤝 Contributing
-
-Contributions are welcome! Please read our [Contributing Guide](CONTRIBUTING.md) and [Code of Conduct](CODE_OF_CONDUCT.md).
-
-1. Fork the repository
-2. Create your feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'Add amazing feature'`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
 
 ---
 
 ## 📄 License
 
-This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the **MIT License**.
 
-**Free to use, modify, and distribute.** If you use this commercially, a attribution or link back is appreciated but not required.
+**Free to use, modify, and distribute.** 
 
 ---
 
@@ -237,10 +169,14 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 
 ---
 
-## 👨‍💻 Author
+## 👨‍💻 Original Author
+
+The original work belongs to: 
 
 **Maxime Bignolet**  
 Front-End Developer – La Rochelle, France
+
+I have modified it for my needs. Check his links:
 
 [![GitHub](https://img.shields.io/badge/GitHub-MaximeBignolet-181717?logo=github)](https://github.com/MaximeBignolet)
 [![Portfolio](https://img.shields.io/badge/Portfolio-maximedev.fr-00DC82)](https://maximedev.fr)
@@ -248,9 +184,7 @@ Front-End Developer – La Rochelle, France
 
 ---
 
-<p align="center">
-  <strong>⭐ If this template helped you, consider giving it a star!</strong>
-</p>
+
 
 <p align="center">
   <a href="https://nuxt-starter-template-seven.vercel.app/">🌐 View Live Demo</a>
